@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KOVA — Where Flavor Meets Vibe</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">KOVA</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#reserve" class="btn btn-gold nav-cta">Reserve a Table</a>
+    <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="close-menu" id="closeMenu"><i class="fas fa-times"></i></button>
+    <ul>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#menu" class="mobile-link">Menu</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#reviews" class="mobile-link">Reviews</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+      <li><a href="#reserve" class="btn btn-gold mobile-link">Reserve a Table</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <span class="hero-tag">Lahore's Finest Dining Experience</span>
+      <h1>Where Flavor<br /><em>Meets Vibe</em></h1>
+      <p>Experience Lahore's most talked-about dining destination — where every bite and every moment feels premium.</p>
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-gold">View Menu</a>
+        <a href="#reserve" class="btn btn-outline">Reserve a Table</a>
+      </div>
+      <div class="trust-bar">
+        <span><i class="fas fa-star"></i> 4.8 Rating</span>
+        <span><i class="fas fa-users"></i> 400+ Happy Customers</span>
+        <span><i class="fas fa-moon"></i> Open Till 2:30 AM</span>
+      </div>
+    </div>
+    <div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container split">
+      <div class="about-visual reveal">
+        <div class="about-img-wrap">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700&q=80" alt="KOVA Interior" />
+          <div class="about-badge"><span>Est.</span><strong>2023</strong></div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <span class="section-tag">Our Story</span>
+        <h2>More Than Just<br />a Restaurant</h2>
+        <p>KOVA is crafted for those who appreciate great food, beautiful spaces, and unforgettable experiences. From signature fusion dishes to a carefully curated ambiance, every detail is designed to elevate your dining moments.</p>
+        <p>We don't just serve food — we create experiences that linger long after the last bite.</p>
+        <div class="about-stats">
+          <div><strong>4.8★</strong><span>Google Rating</span></div>
+          <div><strong>439+</strong><span>Reviews</span></div>
+          <div><strong>2:30 AM</strong><span>Open Till</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section menu-section" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Crafted With Passion</span>
+        <h2>Our Signature Creations</h2>
+        <p>Fusion flavors, premium ingredients, and presentation that's made for the 'gram.</p>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card reveal">
+          <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80')"></div>
+          <div class="menu-info">
+            <span class="menu-tag">Fan Favourite</span>
+            <h3>Naan Tacos</h3>
+            <p>Crispy naan shells loaded with spiced fillings, fresh toppings & signature sauces.</p>
+          </div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=500&q=80')"></div>
+          <div class="menu-info">
+            <span class="menu-tag">Chef's Pick</span>
+            <h3>Bihari Boti Rollito</h3>
+            <p>Tender Bihari boti wrapped in a soft rollito with house-made chutney & greens.</p>
+          </div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=500&q=80')"></div>
+          <div class="menu-info">
+            <span class="menu-tag">Seasonal</span>
+            <h3>Iftar Platters</h3>
+            <p>Curated platters designed for sharing — a feast of flavors for every gathering.</p>
+          </div>
+        </div>
+        <div class="menu-card reveal">
+          <div class="menu-img" style="background-image:url('https://images.unsplash.com/photo-1551782450-a2132b4ba21d?w=500&q=80')"></div>
+          <div class="menu-info">
+            <span class="menu-tag">Must Try</span>
+            <h3>Rollitos</h3>
+            <p>Perfectly rolled, generously filled — our rollitos are a crowd-pleaser every time.</p>
+          </div>
+        </div>
+      </div>
+      <div class="center reveal">
+        <a href="#" class="btn btn-gold">Explore Full Menu <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY KOVA -->
+  <section class="section why-section" id="why">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The KOVA Difference</span>
+        <h2>Why People Love KOVA</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal"><i class="fas fa-couch"></i><h4>Premium Ambiance</h4><p>Aesthetic spaces designed for vibes, photos, and memories.</p></div>
+        <div class="why-card reveal"><i class="fas fa-leaf"></i><h4>Fresh Ingredients</h4><p>Quality-first approach — every dish made with care and freshness.</p></div>
+        <div class="why-card reveal"><i class="fas fa-concierge-bell"></i><h4>Pro Service</h4><p>Friendly, attentive staff that make you feel at home.</p></div>
+        <div class="why-card reveal"><i class="fas fa-moon"></i><h4>Late Night Dining</h4><p>Open till 2:30 AM — perfect for night owls and late cravings.</p></div>
+        <div class="why-card reveal"><i class="fas fa-camera"></i><h4>Instagram-Worthy</h4><p>Every plate is a photo moment. Your feed will thank you.</p></div>
+        <div class="why-card reveal"><i class="fas fa-heart"></i><h4>Perfect for Every Occasion</h4><p>Dates, family dinners, friend hangs — KOVA fits every mood.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery-section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">The Atmosphere</span>
+        <h2>Feel The Vibe</h2>
+        <p>A glimpse into the world of KOVA — where every corner tells a story.</p>
+      </div>
+      <div class="gallery-grid reveal">
+        <div class="g-item tall" style="background-image:url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80')"></div>
+        <div class="g-item" style="background-image:url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&q=80')"></div>
+        <div class="g-item" style="background-image:url('https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=600&q=80')"></div>
+        <div class="g-item wide" style="background-image:url('https://images.unsplash.com/photo-1544148103-0773bf10d330?w=800&q=80')"></div>
+        <div class="g-item" style="background-image:url('https://images.unsplash.com/photo-1559339352-11d035aa65de?w=600&q=80')"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Guest Stories</span>
+        <h2>What Our Guests Say</h2>
+        <div class="rating-summary"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>4.8 / 5 — Based on 439 Reviews</span></div>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card reveal">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"10/10 food and amazing ambiance. KOVA has become our go-to spot every weekend."</p>
+          <div class="reviewer"><div class="avatar">A</div><div><strong>Ahmed R.</strong><span>Google Review</span></div></div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Perfect combination of taste, service, and vibe. The naan tacos are absolutely unreal!"</p>
+          <div class="reviewer"><div class="avatar">S</div><div><strong>Sara M.</strong><span>Google Review</span></div></div>
+        </div>
+        <div class="review-card reveal">
+          <div class="stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+          <p>"Fresh ingredients, beautiful presentation, and a place absolutely worth visiting again."</p>
+          <div class="reviewer"><div class="avatar">Z</div><div><strong>Zara K.</strong><span>Google Review</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE CTA -->
+  <section class="section cta-section" id="reserve">
+    <div class="cta-overlay"></div>
+    <div class="container reveal">
+      <span class="section-tag">Don't Wait</span>
+      <h2>Ready For Your<br />Next Experience?</h2>
+      <p>Book your table now and discover why everyone's talking about KOVA.</p>
+      <div class="cta-btns">
+        <a href="tel:03090003329" class="btn btn-gold">Reserve Now <i class="fas fa-arrow-right"></i></a>
+        <a href="tel:03090003329" class="btn btn-outline">Call Us <i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact-section" id="contact">
+    <div class="container split">
+      <div class="contact-info reveal">
+        <span class="section-tag">Find Us</span>
+        <h2>Visit KOVA</h2>
+        <div class="contact-item"><i class="fas fa-map-marker-alt"></i><div><strong>Address</strong><span>9-B1, Hakim Chowk, PIA Main Boulevard, Block B1, Lahore</span></div></div>
+        <div class="contact-item"><i class="fas fa-phone"></i><div><strong>Phone</strong><a href="tel:03090003329">0309 0003329</a></div></div>
+        <div class="contact-item"><i class="fas fa-clock"></i><div><strong>Hours</strong><span>Open Daily — Until 2:30 AM</span></div></div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+          <a href="https://wa.me/923090003329" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3401.5!2d74.3587!3d31.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDMxJzEzLjQiTiA3NMKwMjEnMzEuMyJF!5e0!3m2!1sen!2s!4v1234567890"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="KOVA Location">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-name">KOVA</div>
+        <p>KOVA — We Set the Vibe</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-facebook"></i></a>
+        <a href="https://wa.me/923090003329"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 KOVA. All rights reserved. | 9-B1, Hakim Chowk, PIA Main Boulevard, Lahore</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/923090003329" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
